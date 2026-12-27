@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="500" viewBox="0 0 1400 500" role="img" aria-labelledby="title desc">
+  <title id="title">Proposed expandable semantic basis for continual learning</title>
+  <desc id="desc">Learn orthogonal reusable feature directions, freeze them, then learn new concepts by sparse recombination and expand with an orthogonal residual when needed.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526579"/></marker>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#bdc8d1"/></pattern>
+  </defs>
+  <rect width="1400" height="500" rx="24" fill="#f7f8f6"/>
+  <text x="44" y="48" fill="#0c7169" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">THE PROPOSED LEARNING LOOP</text>
+  <text x="44" y="82" fill="#17344a" font-family="Arial,sans-serif" font-size="25" font-weight="700">Build reusable directions once. Let later concepts reuse them.</text>
+
+  <rect x="42" y="112" width="360" height="300" rx="18" fill="#ffffff" stroke="#d7e0e5"/>
+  <circle cx="74" cy="146" r="17" fill="#d9eeea"/><text x="74" y="152" text-anchor="middle" fill="#08766c" font-family="Arial,sans-serif" font-size="17" font-weight="700">1</text>
+  <text x="104" y="152" fill="#17344a" font-family="Arial,sans-serif" font-size="18" font-weight="700">Learn a foundation</text>
+  <text x="65" y="183" fill="#516579" font-family="Arial,sans-serif" font-size="14">Train early concepts into distinct directions.</text>
+  <rect x="69" y="207" width="86" height="59" rx="10" fill="#edf3f6"/><text x="112" y="232" text-anchor="middle" fill="#365b71" font-family="Arial,sans-serif" font-size="13" font-weight="700">base</text><text x="112" y="251" text-anchor="middle" fill="#526579" font-family="Arial,sans-serif" font-size="12">concepts</text>
+  <line x1="164" y1="237" x2="211" y2="237" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="223" y="201" width="146" height="72" rx="10" fill="#e5f3f0" stroke="#9bcfc4"/>
+  <text x="296" y="226" text-anchor="middle" fill="#08766c" font-family="Arial,sans-serif" font-size="14" font-weight="700">U = [u₁  u₂  u₃]</text>
+  <text x="296" y="250" text-anchor="middle" fill="#365b71" font-family="Arial,sans-serif" font-size="13">UᵀU ≈ I</text>
+  <line x1="91" y1="342" x2="165" y2="342" stroke="#dd7650" stroke-width="3"/>
+  <line x1="91" y1="342" x2="91" y2="295" stroke="#365bab" stroke-width="3"/>
+  <line x1="91" y1="342" x2="132" y2="303" stroke="#0b8d7a" stroke-width="3"/>
+  <text x="182" y="314" fill="#17344a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Encourage separation</text>
+  <text x="182" y="336" fill="#516579" font-family="Arial,sans-serif" font-size="13">of foundational directions</text>
+  <text x="182" y="359" fill="#516579" font-family="Arial,sans-serif" font-size="13">then freeze or protect them.</text>
+  <rect x="65" y="376" width="314" height="23" rx="8" fill="#f4f6f7"/>
+  <text x="222" y="392" text-anchor="middle" fill="#657487" font-family="Arial,sans-serif" font-size="11">Orthogonality is a constraint, not a semantic guarantee.</text>
+
+  <line x1="410" y1="258" x2="459" y2="258" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="431" y1="228" x2="431" y2="286" stroke="#d77750" stroke-width="3"/>
+  <text x="431" y="311" text-anchor="middle" fill="#ad5534" font-family="Arial,sans-serif" font-size="11" font-weight="700">FREEZE</text>
+
+  <rect x="474" y="112" width="460" height="300" rx="18" fill="#ffffff" stroke="#d7e0e5"/>
+  <circle cx="507" cy="146" r="17" fill="#d9eeea"/><text x="507" y="152" text-anchor="middle" fill="#08766c" font-family="Arial,sans-serif" font-size="17" font-weight="700">2</text>
+  <text x="537" y="152" fill="#17344a" font-family="Arial,sans-serif" font-size="18" font-weight="700">Compose a new concept</text>
+  <text x="497" y="183" fill="#516579" font-family="Arial,sans-serif" font-size="14">Use a few examples to fit sparse coefficients.</text>
+  <rect x="500" y="211" width="91" height="58" rx="10" fill="#fff1e9" stroke="#edc8b7"/>
+  <circle cx="523" cy="234" r="8" fill="#dc815e"/><circle cx="550" cy="248" r="8" fill="#dc815e"/><circle cx="570" cy="228" r="8" fill="#dc815e"/>
+  <text x="545" y="284" text-anchor="middle" fill="#7a5141" font-family="Arial,sans-serif" font-size="11">few examples</text>
+  <line x1="601" y1="239" x2="645" y2="239" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="658" y="207" width="241" height="67" rx="11" fill="#eef5f8" stroke="#c8dbe2"/>
+  <text x="778" y="232" text-anchor="middle" fill="#17344a" font-family="Arial,sans-serif" font-size="17" font-weight="700">wₙₑw = Uα</text>
+  <text x="778" y="255" text-anchor="middle" fill="#516579" font-family="Arial,sans-serif" font-size="13">sparse α selects useful primitives</text>
+  <text x="500" y="321" fill="#17344a" font-family="Arial,sans-serif" font-size="14" font-weight="700">If the basis cannot explain the task:</text>
+  <rect x="500" y="338" width="399" height="46" rx="10" fill="url(#dots)" stroke="#c7d2d9" stroke-dasharray="5 5"/>
+  <text x="700" y="358" text-anchor="middle" fill="#365b71" font-family="Arial,sans-serif" font-size="14" font-weight="700">learn a residual direction r ⟂ span(U)</text>
+  <text x="700" y="376" text-anchor="middle" fill="#657487" font-family="Arial,sans-serif" font-size="11">then decide whether to consolidate it for later reuse</text>
+
+  <line x1="944" y1="258" x2="989" y2="258" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="1005" y="112" width="353" height="300" rx="18" fill="#17344a"/>
+  <circle cx="1038" cy="146" r="17" fill="#d9eeea"/><text x="1038" y="152" text-anchor="middle" fill="#08766c" font-family="Arial,sans-serif" font-size="17" font-weight="700">3</text>
+  <text x="1068" y="152" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Make learning cumulative</text>
+  <text x="1030" y="190" fill="#d4e4eb" font-family="Arial,sans-serif" font-size="14">Later concepts reuse earlier structure.</text>
+  <rect x="1034" y="220" width="295" height="48" rx="10" fill="#26475c"/>
+  <text x="1181" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15">primitive + primitive → concept</text>
+  <rect x="1034" y="284" width="295" height="48" rx="10" fill="#26475c"/>
+  <text x="1181" y="314" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15">concept + new direction → next concept</text>
+  <text x="1032" y="365" fill="#a9c5d0" font-family="Arial,sans-serif" font-size="13">Measure examples needed at each stage.</text>
+  <text x="1032" y="386" fill="#a9c5d0" font-family="Arial,sans-serif" font-size="13">The target is easier future acquisition.</text>
+
+  <text x="44" y="457" fill="#6b7b88" font-family="Arial,sans-serif" font-size="12">Conceptual proposal. The released pilot tests one-step feature admission in a synthetic task; it does not implement this orthogonal-basis architecture.</text>
+</svg>
