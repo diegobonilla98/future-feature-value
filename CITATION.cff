@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this exploratory benchmark or its results, please cite the repository."
+title: "Does Learning the Value of a Feature Slot Pay Off?"
+authors:
+  - family-names: Bonilla
+    given-names: Diego
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT

@@ -1,0 +1,10 @@
+.research/
+results/
+data/
+scratch/
+*.pt
+*.log
+__pycache__/
+.env*
+*credential*
+*transcript*
